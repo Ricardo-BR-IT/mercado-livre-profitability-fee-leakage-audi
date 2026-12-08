@@ -1,0 +1,29 @@
+{
+  "slug": "mercado-livre-profitability-fee-leakage-audi",
+  "name": "Mercado Livre Profitability & Fee Leakage Auditor",
+  "platform": "apify",
+  "niche": "Apify Store • E-commerce Intelligence",
+  "pitch_summary": "Automates SKU-level net margin calculations by cross-referencing dynamic marketplace fees, shipping category dimensions, and regional ICMS/ST tax rules. It identifies financial leakage where sellers are losing money due to misclassified shipping weights or platform fee updates.",
+  "price_display": "R$ 249,00/mês",
+  "actions": [
+    "calculate_sku_net_margin",
+    "detect_shipping_fee_anomalies",
+    "simulate_tax_impact_by_region"
+  ],
+  "sample_payload": {
+    "sku_id": "MLB349201842",
+    "cost_of_goods_sold": 85.5,
+    "listing_type": "premium",
+    "shipping_method": "mercado_envios_full",
+    "declared_weight_kg": 1.2,
+    "origin_state": "SP",
+    "competitor_price_tracking": true
+  },
+  "scopes": [
+    "dataset:read",
+    "dataset:write",
+    "actor:run",
+    "actor:build"
+  ],
+  "payment_url": "https://buy.stripe.com/3cIdRbbsl09I1lO6g39N522"
+}
